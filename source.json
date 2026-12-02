@@ -73,6 +73,14 @@
       "iconURL": "https://avatars.githubusercontent.com/u/345469679?v=4",
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-02T19:19:43.204090+00:00",
+          "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/32fa12b1f360-aa2f8115a271.ipa",
+          "size": 14621170,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-11-25T13:06:10.116537+00:00",
@@ -161,10 +169,10 @@
           "minOSVersion": "16.4"
         }
       ],
-      "version": "0.1.0",
-      "versionDate": "2026-11-25T13:06:10.116537+00:00",
-      "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/32fa12b1f360-b320e5976b53.ipa",
-      "size": 14616158
+      "version": "0.1.1",
+      "versionDate": "2026-12-02T19:19:43.204090+00:00",
+      "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/32fa12b1f360-aa2f8115a271.ipa",
+      "size": 14621170
     },
     {
       "name": "Melancholy",
