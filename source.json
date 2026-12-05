@@ -202,6 +202,27 @@
       "versionDate": "2026-11-24T09:37:45.482782+00:00",
       "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/726ce02e6337-dde9a9d5452c.ipa",
       "size": 10808646
+    },
+    {
+      "name": "Конвивиум",
+      "bundleIdentifier": "com.marzipan.convivium",
+      "developerName": "MarzVoid",
+      "localizedDescription": "Конвивиум",
+      "iconURL": "https://avatars.githubusercontent.com/u/345469679?v=4",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-05T19:10:50.528055+00:00",
+          "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/307375ecc528-cc7df48b2a74.ipa",
+          "size": 15137229,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-05T19:10:50.528055+00:00",
+      "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/307375ecc528-cc7df48b2a74.ipa",
+      "size": 15137229
     }
   ]
 }
