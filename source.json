@@ -240,6 +240,14 @@
       "iconURL": "https://avatars.githubusercontent.com/u/345469679?v=4",
       "versions": [
         {
+          "version": "0.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-20T17:02:53.166705+00:00",
+          "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/ecdd42d457a5-6d2774d80cf1.ipa",
+          "size": 10054570,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.0.0",
           "buildVersion": "1",
           "date": "2026-12-18T16:44:05.795869+00:00",
@@ -248,10 +256,10 @@
           "minOSVersion": "16.4"
         }
       ],
-      "version": "0.0.0",
-      "versionDate": "2026-12-18T16:44:05.795869+00:00",
-      "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/ecdd42d457a5-ba049bab1315.ipa",
-      "size": 10009622
+      "version": "0.0.1",
+      "versionDate": "2026-12-20T17:02:53.166705+00:00",
+      "downloadURL": "https://raw.githubusercontent.com/MarzVoid/MarzipanSource/main/ipa/ecdd42d457a5-6d2774d80cf1.ipa",
+      "size": 10054570
     }
   ]
 }
